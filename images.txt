@@ -1,5 +1,6 @@
-neo4j:2025.10.1
-redis:8.8.2
+ghcr.io/mhsanaei/3x-ui:v3.11.0
+#neo4j:2025.10.1
+#redis:8.8.2
 #paradedb/paradedb:v0.22.2-pg17
 #busybox:1.36
 #searxng/searxng:latest
